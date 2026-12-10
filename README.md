@@ -1,25 +1,26 @@
+<!-- MARCOS VITOR.EXE | GitHub Profile README -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:0E7490,100:22D3EE&text=Marcos%20Vitor&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=Software%20que%20resolve%20problemas%20reais&descAlignY=58&animation=fadeIn" alt="Marcos Vitor - Desenvolvedor Full Stack" />
+<img src="assets/hero.png" width="100%" alt="Marcos Vitor — Analista de Sistemas, Desenvolvedor Full Stack e fundador da Axion Software. Identidade visual cyberpunk." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=Analista+de+Sistemas+%26+Desenvolvedor+Full+Stack;SaaS+%E2%80%A2+Sa%C3%BAde+digital+%E2%80%A2+Automa%C3%A7%C3%A3o;Node.js+%E2%80%A2+NestJS+%E2%80%A2+Next.js+%E2%80%A2+TypeScript" alt="Apresentação animada" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1200&color=49FF91&center=true&vCenter=true&width=850&lines=%24+whoami+%E2%86%92+Analista+de+Sistemas;%24+build+--stack+fullstack;%24+deploy+--environment+production;%24+keep_learning+%26%26+keep_building" alt="Terminal animado: analista de sistemas, desenvolvimento full stack e aprendizado contínuo" />
 
-<br>
-
-<a href="https://marcosvitordev.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/marcosvitor0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:marcosvitor.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
-<a href="https://wa.me/5568999981509"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+<a href="https://marcosvitordev.netlify.app/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-123A33?style=for-the-badge&logo=googlechrome&logoColor=49FF91" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/marcosvitor0/"><img src="https://img.shields.io/badge/LinkedIn-123A33?style=for-the-badge&logo=linkedin&logoColor=49FF91" alt="LinkedIn" /></a>
+<a href="mailto:marcosvitor.dev@gmail.com"><img src="https://img.shields.io/badge/E--mail-123A33?style=for-the-badge&logo=gmail&logoColor=49FF91" alt="E-mail" /></a>
+<a href="https://wa.me/5568999981509"><img src="https://img.shields.io/badge/WhatsApp-123A33?style=for-the-badge&logo=whatsapp&logoColor=49FF91" alt="WhatsApp" /></a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Desenvolvedor-Full%20Stack-22D3EE?style=flat-square&labelColor=0F172A" alt="Desenvolvedor Full Stack" />
-<img src="https://img.shields.io/badge/N%C3%ADvel-Pleno%20inicial-2DD4BF?style=flat-square&labelColor=0F172A" alt="Nível profissional: Pleno inicial" />
-<img src="https://img.shields.io/badge/Local-Sena%20Madureira%20%E2%80%A2%20AC-F59E0B?style=flat-square&labelColor=0F172A" alt="Sena Madureira, Acre" />
+<img src="https://img.shields.io/badge/Desenvolvedor-Full%20Stack-49FF91?style=flat-square&labelColor=081820" alt="Desenvolvedor Full Stack" />
+<img src="https://img.shields.io/badge/N%C3%ADvel-Pleno%20inicial-28D9C6?style=flat-square&labelColor=081820" alt="Nível profissional: Pleno inicial" />
+<img src="https://img.shields.io/badge/Local-Sena%20Madureira%20%E2%80%A2%20AC-F59E0B?style=flat-square&labelColor=081820" alt="Sena Madureira, Acre" />
 
 </div>
 
-## `> whoami`
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `01 // whoami`
 
 <table align="center" width="100%">
 <tr>
@@ -34,14 +35,18 @@ Tenho formação em **Análise e Desenvolvimento de Sistemas**, Técnico em Info
 </td>
 <td width="40%" valign="top">
 
-### Snapshot 2026
+### `profile.json`
 
-- 🧩 Produtos SaaS de ponta a ponta
-- 🏥 Sistemas para saúde e gestão
-- 🔐 Autenticação, RBAC e auditoria
-- ☁️ Deploy Linux, Nginx, PM2 e cloud
-- 👨‍🏫 Experiência ensinando tecnologia
-- 📍 Sena Madureira, Acre, Brasil
+```json
+{
+  "user": "marcosvitordev",
+  "role": "Full Stack Developer",
+  "company": "Axion Software",
+  "location": "Acre, Brasil",
+  "focus": ["SaaS", "HealthTech", "Automation"],
+  "status": "open_to_projects"
+}
+```
 
 </td>
 </tr>
@@ -49,7 +54,10 @@ Tenho formação em **Análise e Desenvolvimento de Sistemas**, Técnico em Info
 
 > `const objetivo = "construir software útil, seguro e sustentável";`
 
-## Axion Software
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `02 // axion_software` — Minha empresa
 
 <table align="center" width="100%">
 <tr>
@@ -70,13 +78,16 @@ Sou fundador da **Axion Software**, empresa voltada ao desenvolvimento de sistem
 
 <br>
 
-<a href="mailto:marcosvitor.dev@gmail.com"><img src="https://img.shields.io/badge/Solicitar%20projeto-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Solicitar projeto à Axion Software" /></a>
+<a href="mailto:marcosvitor.dev@gmail.com"><img src="https://img.shields.io/badge/Solicitar%20projeto-28D9C6?style=for-the-badge&logo=gmail&logoColor=white" alt="Solicitar projeto à Axion Software" /></a>
 
 </td>
 </tr>
 </table>
 
-## Stack de trabalho
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `03 // tech_stack` — Tecnologias
 
 <div align="center">
 
@@ -90,16 +101,19 @@ Sou fundador da **Axion Software**, empresa voltada ao desenvolvimento de sistem
 
 <br><br>
 
-![REST API](https://img.shields.io/badge/REST%20API-0F172A?style=flat-square&logo=fastapi&logoColor=22D3EE)
-![TypeORM](https://img.shields.io/badge/TypeORM-0F172A?style=flat-square&logo=typeorm&logoColor=F59E0B)
-![JWT](https://img.shields.io/badge/JWT-0F172A?style=flat-square&logo=jsonwebtokens&logoColor=2DD4BF)
-![Swagger](https://img.shields.io/badge/Swagger-0F172A?style=flat-square&logo=swagger&logoColor=85EA2D)
-![Vitest](https://img.shields.io/badge/Vitest-0F172A?style=flat-square&logo=vitest&logoColor=6E9F18)
-![Playwright](https://img.shields.io/badge/Playwright-0F172A?style=flat-square&logo=playwright&logoColor=2EAD33)
+![REST API](https://img.shields.io/badge/REST%20API-081820?style=flat-square&logo=fastapi&logoColor=49FF91)
+![TypeORM](https://img.shields.io/badge/TypeORM-081820?style=flat-square&logo=typeorm&logoColor=F59E0B)
+![JWT](https://img.shields.io/badge/JWT-081820?style=flat-square&logo=jsonwebtokens&logoColor=28D9C6)
+![Swagger](https://img.shields.io/badge/Swagger-081820?style=flat-square&logo=swagger&logoColor=85EA2D)
+![Vitest](https://img.shields.io/badge/Vitest-081820?style=flat-square&logo=vitest&logoColor=6E9F18)
+![Playwright](https://img.shields.io/badge/Playwright-081820?style=flat-square&logo=playwright&logoColor=2EAD33)
 
 </div>
 
-## Produtos que representam minha evolução
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `04 // projects` — Produtos e projetos
 
 <table align="center" width="100%">
 <tr>
@@ -110,17 +124,17 @@ Sou fundador da **Axion Software**, empresa voltada ao desenvolvimento de sistem
 Plataforma SaaS que conecta municípios, institutos e profissionais em fluxos de solicitações, autorizações, agendamentos, atendimentos, contrarreferência, assinatura em tablet, documentos e indicadores.
 
 <p>
-<img src="https://img.shields.io/badge/Next.js%2015-111827?style=flat-square&logo=nextdotjs" alt="Next.js 15" />
-<img src="https://img.shields.io/badge/Express-111827?style=flat-square&logo=express" alt="Express" />
-<img src="https://img.shields.io/badge/MySQL-111827?style=flat-square&logo=mysql" alt="MySQL" />
-<img src="https://img.shields.io/badge/S3-111827?style=flat-square&logo=amazons3" alt="S3" />
+<img src="https://img.shields.io/badge/Next.js%2015-081820?style=flat-square&logo=nextdotjs" alt="Next.js 15" />
+<img src="https://img.shields.io/badge/Express-081820?style=flat-square&logo=express" alt="Express" />
+<img src="https://img.shields.io/badge/MySQL-081820?style=flat-square&logo=mysql" alt="MySQL" />
+<img src="https://img.shields.io/badge/S3-081820?style=flat-square&logo=amazons3" alt="S3" />
 </p>
 
 `RBAC` `JWT` `PDFs` `auditoria` `migrations` `Nginx` `PM2`
 
 <p><strong>🟢 Em produção • Projeto comercial privado</strong></p>
 
-<img src="https://img.shields.io/badge/Projeto%20comercial-C%C3%B3digo%20privado-334155?style=for-the-badge&logo=github" alt="Projeto comercial com código privado" />
+<img src="https://img.shields.io/badge/Projeto%20comercial-C%C3%B3digo%20privado-173E39?style=for-the-badge&logo=github" alt="Projeto comercial com código privado" />
 
 </td>
 <td width="50%" valign="top">
@@ -130,17 +144,17 @@ Plataforma SaaS que conecta municípios, institutos e profissionais em fluxos de
 Sistema de aprazamento de medicamentos orientado pela rotina do paciente e por regras clínicas. Gera calendários posológicos, calcula intervalos seguros e trata conflitos com refeições e jejum.
 
 <p>
-<img src="https://img.shields.io/badge/NestJS-111827?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
-<img src="https://img.shields.io/badge/Next.js-111827?style=flat-square&logo=nextdotjs" alt="Next.js" />
-<img src="https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/TypeORM-111827?style=flat-square&logo=typeorm&logoColor=FE0803" alt="TypeORM" />
+<img src="https://img.shields.io/badge/NestJS-081820?style=flat-square&logo=nestjs&logoColor=E0234E" alt="NestJS" />
+<img src="https://img.shields.io/badge/Next.js-081820?style=flat-square&logo=nextdotjs" alt="Next.js" />
+<img src="https://img.shields.io/badge/PostgreSQL-081820?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/TypeORM-081820?style=flat-square&logo=typeorm&logoColor=FE0803" alt="TypeORM" />
 </p>
 
 `motor de regras` `sessões` `auditoria` `Vitest` `Playwright`
 
 <p><strong>🟡 Em evolução • Produto privado</strong></p>
 
-<img src="https://img.shields.io/badge/Produto%20Full%20Stack-C%C3%B3digo%20privado-334155?style=for-the-badge&logo=github" alt="Produto Full Stack com código privado" />
+<img src="https://img.shields.io/badge/Produto%20Full%20Stack-C%C3%B3digo%20privado-173E39?style=for-the-badge&logo=github" alt="Produto Full Stack com código privado" />
 
 </td>
 </tr>
@@ -155,7 +169,7 @@ Desafio Full Stack com Pokédex global, autenticação JWT, autorização por pr
 
 <p><strong>✅ Concluído • Código público</strong></p>
 
-<a href="https://github.com/marcosvitordev/pokemon-management-system"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório do Centro Pokémon" /></a>
+<a href="https://github.com/marcosvitordev/pokemon-management-system"><img src="https://img.shields.io/badge/Ver%20reposit%C3%B3rio-081820?style=for-the-badge&logo=github&logoColor=white" alt="Ver repositório do Centro Pokémon" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -168,7 +182,7 @@ SaaS para sindicatos e associações, com cadastro de associados, emissão autom
 
 <p><strong>🟢 Em produção • Projeto comercial privado</strong></p>
 
-<img src="https://img.shields.io/badge/Projeto%20comercial-C%C3%B3digo%20privado-334155?style=for-the-badge&logo=github" alt="Projeto comercial com código privado" />
+<img src="https://img.shields.io/badge/Projeto%20comercial-C%C3%B3digo%20privado-173E39?style=for-the-badge&logo=github" alt="Projeto comercial com código privado" />
 
 </td>
 </tr>
@@ -237,7 +251,7 @@ Sistema para geração de certificados em PDF, QR Code de validação, autentica
 
 Portfólio responsivo com apresentação profissional, galeria de projetos e formulário de contato integrado ao EmailJS.
 
-<p><code>React 19</code> <code>JavaScript</code> <code>CSS</code> <code>EmailJS</code></p>
+<p><code>React 19</code> <code>TypeScript</code> <code>CSS</code> <code>EmailJS</code></p>
 
 <a href="https://marcosvitordev.netlify.app/"><strong>→ Ver projeto</strong></a> • <a href="https://github.com/marcosvitordev/portifolio-react"><strong>GitHub</strong></a>
 
@@ -256,7 +270,10 @@ Projeto de gestão com operações CRUD e banco SQLite, criado para praticar per
 </tr>
 </table>
 
-## Impacto aplicado
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `05 // capabilities` — Impacto aplicado
 
 <table align="center" width="100%">
 <tr>
@@ -293,7 +310,10 @@ Deploy e manutenção em VPS Linux com Nginx, PM2, bancos relacionais, migration
 </tr>
 </table>
 
-## Meu momento técnico
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `06 // roadmap` — Evolução técnica
 
 <table align="center" width="100%">
 <tr>
@@ -324,7 +344,10 @@ Deploy e manutenção em VPS Linux com Nginx, PM2, bancos relacionais, migration
 </tr>
 </table>
 
-## GitHub em números
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `07 // github_activity` — GitHub
 
 <table align="center" width="100%">
 <tr>
@@ -349,8 +372,8 @@ Deploy e manutenção em VPS Linux com Nginx, PM2, bancos relacionais, migration
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/marcosvitordev?label=Seguidores&style=for-the-badge&color=0891B2&labelColor=0F172A&logo=github" alt="Seguidores no GitHub" />
-<img src="https://img.shields.io/github/stars/marcosvitordev?affiliations=OWNER&style=for-the-badge&color=2DD4BF&labelColor=0F172A&logo=github" alt="Estrelas nos repositórios" />
+<img src="https://img.shields.io/github/followers/marcosvitordev?label=Seguidores&style=for-the-badge&color=28D9C6&labelColor=081820&logo=github" alt="Seguidores no GitHub" />
+<img src="https://img.shields.io/github/stars/marcosvitordev?affiliations=OWNER&style=for-the-badge&color=28D9C6&labelColor=081820&logo=github" alt="Estrelas nos repositórios" />
 
 <br><br>
 
@@ -358,11 +381,14 @@ Deploy e manutenção em VPS Linux com Nginx, PM2, bancos relacionais, migration
 
 <br>
 
-<sub>Contagem verificada em agosto de 2026, incluindo projetos públicos e privados.</sub>
+<sub>Registro histórico de agosto de 2026, informado no README anterior. Os indicadores de seguidores e estrelas são dinâmicos.</sub>
 
 </div>
 
-## Formação e experiência
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `08 // education` — Formação e experiência
 
 <table align="center" width="100%">
 <thead>
@@ -408,19 +434,25 @@ I hold a degree in Systems Analysis and Development and I am currently pursuing 
 
 </details>
 
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## `09 // connect` — Vamos conversar
+
 <div align="center">
 
-### Vamos construir algo útil?
+**Construindo soluções reais, uma linha de código de cada vez.**
 
-Estou aberto a projetos, colaborações e oportunidades em desenvolvimento de software..
+Estou aberto a projetos, colaborações e oportunidades em desenvolvimento de software.
 
-<a href="mailto:marcosvitor.dev@gmail.com"><img src="https://img.shields.io/badge/Fale%20comigo-22D3EE?style=for-the-badge&logo=gmail&logoColor=0F172A" alt="Fale comigo por e-mail" /></a>
-<a href="https://marcosvitordev.netlify.app/"><img src="https://img.shields.io/badge/Conhe%C3%A7a%20meu%20trabalho-2DD4BF?style=for-the-badge&logo=googlechrome&logoColor=0F172A" alt="Conheça meu portfólio" /></a>
+<a href="mailto:marcosvitor.dev@gmail.com"><img src="https://img.shields.io/badge/Enviar%20mensagem-081820?style=for-the-badge&logo=gmail&logoColor=49FF91" alt="Enviar e-mail" /></a>
+<a href="https://marcosvitordev.netlify.app/"><img src="https://img.shields.io/badge/Acessar%20portf%C3%B3lio-081820?style=for-the-badge&logo=googlechrome&logoColor=49FF91" alt="Acessar portfólio" /></a>
 
-<br><br>
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=marcosvitordev&label=Visitas%20ao%20perfil&color=0891B2&style=flat-square" alt="Contador de visitas do perfil" />
+<a href="https://open.spotify.com/search/Happy%20Nation%20Ace%20of%20Base"><img src="https://img.shields.io/badge/OST%20%7C%20Happy%20Nation%20%E2%80%94%20Ace%20of%20Base-081820?style=flat-square&logo=spotify&logoColor=49FF91" alt="Trilha sonora opcional: Happy Nation, Ace of Base, no Spotify" /></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:22D3EE,50:0E7490,100:0F172A" alt="Rodapé" />
+<img src="https://komarev.com/ghpvc/?username=marcosvitordev&label=Visitas%20ao%20perfil&color=16865a&style=flat-square" alt="Contador de visitas do perfil" />
+
+<img src="assets/footer.png" width="100%" alt="Session complete — keep learning and keep building" />
 
 </div>
